@@ -1,7 +1,10 @@
 class Solution {
+    static constexpr long long MOD = 1'000'000'007;
+
     static long long arithmeticSum(long long first, long long count) {
         if (count <= 0) return 0;
-        return count * (2 * first + count - 1) / 2;
+        long long total = count * (2 * first + count - 1) / 2;
+        return total % MOD;
     }
 
 public:
@@ -12,6 +15,6 @@ public:
         long long lowCount = min(count, k);
         long long highCount = count - lowCount;
 
-        return arithmeticSum(1, lowCount) + arithmeticSum(target, highCount);
+        return (arithmeticSum(1, lowCount) + arithmeticSum(target, highCount)) % MOD;
     }
 };
