@@ -63,15 +63,18 @@ Explanation: We can see, that nums = [1] is beautiful.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 7.7 MB  
-**Submitted:** 2026-12-30T15:44:01.588Z  
+**Runtime:** 1 ms (beats 13.25%)  
+**Memory:** 8.1 MB (beats 84.34%)  
+**Submitted:** 2026-12-30T15:44:32.233Z  
 
 ```cpp
 class Solution {
+    static constexpr long long MOD = 1'000'000'007;
+
     static long long arithmeticSum(long long first, long long count) {
         if (count <= 0) return 0;
-        return count * (2 * first + count - 1) / 2;
+        long long total = count * (2 * first + count - 1) / 2;
+        return total % MOD;
     }
 
 public:
@@ -82,7 +85,7 @@ public:
         long long lowCount = min(count, k);
         long long highCount = count - lowCount;
 
-        return arithmeticSum(1, lowCount) + arithmeticSum(target, highCount);
+        return (arithmeticSum(1, lowCount) + arithmeticSum(target, highCount)) % MOD;
     }
 };
 ```
