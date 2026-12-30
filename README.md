@@ -56,6 +56,7 @@
 ## Array
 |  |
 | ------- |
+| [0198-house-robber](https://github.com/JayantKumar12209/DSA-Solution/tree/master/0198-house-robber) |
 | [4109-count-valid-suffix-sorts-ii](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4109-count-valid-suffix-sorts-ii) |
 ## Hash Table
 |  |
@@ -81,4 +82,8 @@
 |  |
 | ------- |
 | [4109-count-valid-suffix-sorts-ii](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4109-count-valid-suffix-sorts-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0198-house-robber](https://github.com/JayantKumar12209/DSA-Solution/tree/master/0198-house-robber) |
 <!---LeetCode Topics End-->
