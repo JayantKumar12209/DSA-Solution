@@ -51,3 +51,34 @@
 *Last updated: 2026-12-30* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4109-count-valid-suffix-sorts-ii) |
+## Hash Table
+|  |
+| ------- |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4109-count-valid-suffix-sorts-ii) |
+## Sliding Window
+|  |
+| ------- |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4109-count-valid-suffix-sorts-ii) |
+## Rolling Hash
+|  |
+| ------- |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4109-count-valid-suffix-sorts-ii) |
+## String Matching
+|  |
+| ------- |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4109-count-valid-suffix-sorts-ii) |
+## Counting
+|  |
+| ------- |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4109-count-valid-suffix-sorts-ii) |
+## Hash Function
+|  |
+| ------- |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4109-count-valid-suffix-sorts-ii) |
+<!---LeetCode Topics End-->
