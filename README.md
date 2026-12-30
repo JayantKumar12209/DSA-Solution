@@ -65,4 +65,20 @@
 |  |
 | ------- |
 | [4107-count-valid-suffix-sorts-i](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4107-count-valid-suffix-sorts-i) |
+## String
+|  |
+| ------- |
+| [4108-minimum-cost-to-make-red-nodes-connected](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4108-minimum-cost-to-make-red-nodes-connected) |
+## Dynamic Programming
+|  |
+| ------- |
+| [4108-minimum-cost-to-make-red-nodes-connected](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4108-minimum-cost-to-make-red-nodes-connected) |
+## Tree
+|  |
+| ------- |
+| [4108-minimum-cost-to-make-red-nodes-connected](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4108-minimum-cost-to-make-red-nodes-connected) |
+## Depth-First Search
+|  |
+| ------- |
+| [4108-minimum-cost-to-make-red-nodes-connected](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4108-minimum-cost-to-make-red-nodes-connected) |
 <!---LeetCode Topics End-->
