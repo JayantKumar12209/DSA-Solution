@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-42-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-44-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--30-green?style=for-the-badge)
 
@@ -19,15 +19,15 @@
 | Difficulty | Solved |
 |:---:|:---:|
 | 🟢 Easy | **14** |
-| 🟡 Medium | **26** |
+| 🟡 Medium | **28** |
 | 🔴 Hard | **2** |
-| **Total** | **42** |
+| **Total** | **44** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| C++ | **42** |
+| C++ | **44** |
 
 ## 📂 Repository Structure
 
@@ -51,35 +51,3 @@
 *Last updated: 2026-12-30* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [4107-count-valid-suffix-sorts-i](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4107-count-valid-suffix-sorts-i) |
-## Hash Table
-|  |
-| ------- |
-| [4107-count-valid-suffix-sorts-i](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4107-count-valid-suffix-sorts-i) |
-## Counting
-|  |
-| ------- |
-| [4107-count-valid-suffix-sorts-i](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4107-count-valid-suffix-sorts-i) |
-## String
-|  |
-| ------- |
-| [4106-find-mismatched-segments-between-two-strings](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4106-find-mismatched-segments-between-two-strings) |
-| [4108-minimum-cost-to-make-red-nodes-connected](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4108-minimum-cost-to-make-red-nodes-connected) |
-## Dynamic Programming
-|  |
-| ------- |
-| [4108-minimum-cost-to-make-red-nodes-connected](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4108-minimum-cost-to-make-red-nodes-connected) |
-## Tree
-|  |
-| ------- |
-| [4108-minimum-cost-to-make-red-nodes-connected](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4108-minimum-cost-to-make-red-nodes-connected) |
-## Depth-First Search
-|  |
-| ------- |
-| [4108-minimum-cost-to-make-red-nodes-connected](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4108-minimum-cost-to-make-red-nodes-connected) |
-<!---LeetCode Topics End-->
