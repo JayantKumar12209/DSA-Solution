@@ -14,6 +14,7 @@ public:
             if (delta != 0) return 0;
         }
 
+        // First index where nums and target differ (prefix must stay untouched)
         int mismatchPos = len - 1;
         for (int idx = 0; idx < len; ++idx) {
             if (nums[idx] != target[idx]) {
@@ -22,6 +23,7 @@ public:
             }
         }
 
+        // Earliest index from which target is non-increasing till the end
         int nonIncStart = 0;
         for (int idx = len - 1; idx > 0; --idx) {
             if (target[idx] > target[idx - 1]) {
@@ -30,31 +32,7 @@ public:
             }
         }
 
-        // Confirm candidates in [nonIncStart, mismatchPos] by exact suffix-sort check
-        // for safety against duplicate-value edge cases.
-        int validCount = 0;
-        for (int start = nonIncStart; start <= mismatchPos; ++start) {
-            bool prefixMatches = true;
-            for (int k = 0; k < start; ++k) {
-                if (nums[k] != target[k]) {
-                    prefixMatches = false;
-                    break;
-                }
-            }
-            if (!prefixMatches) continue;
-
-            vector<int> tail(nums.begin() + start, nums.end());
-            sort(tail.begin(), tail.end(), greater<int>());
-            bool suffixMatches = true;
-            for (int k = start; k < len; ++k) {
-                if (tail[k - start] != target[k]) {
-                    suffixMatches = false;
-                    break;
-                }
-            }
-            if (suffixMatches) ++validCount;
-        }
-
-        return validCount;
+        if (nonIncStart > mismatchPos) return 0;
+        return mismatchPos - nonIncStart + 1;
     }
 };
