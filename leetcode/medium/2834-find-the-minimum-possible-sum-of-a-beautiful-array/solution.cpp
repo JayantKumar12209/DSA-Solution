@@ -1,19 +1,17 @@
 class Solution {
-    static long long sumRange(long long start, long long count) {
-        return count * (2 * start + (count - 1)) / 2;
+    static long long arithmeticSum(long long first, long long count) {
+        if (count <= 0) return 0;
+        return count * (2 * first + count - 1) / 2;
     }
 
 public:
     long long minimumPossibleSum(int n, int target) {
-        long long total = n;
-        long long bound = target;
+        long long count = n;
+        long long k = target / 2;
 
-        long long prefixCount = min(total, bound / 2);
-        long long suffixCount = total - prefixCount;
+        long long lowCount = min(count, k);
+        long long highCount = count - lowCount;
 
-        long long prefixSum = sumRange(1, prefixCount);
-        long long suffixSum = sumRange(bound, suffixCount);
-
-        return prefixSum + suffixSum;
+        return arithmeticSum(1, lowCount) + arithmeticSum(target, highCount);
     }
 };
