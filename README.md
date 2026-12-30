@@ -51,3 +51,14 @@
 *Last updated: 2026-12-30* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [2834-find-the-minimum-possible-sum-of-a-beautiful-array](https://github.com/JayantKumar12209/DSA-Solution/tree/master/2834-find-the-minimum-possible-sum-of-a-beautiful-array) |
+## Greedy
+|  |
+| ------- |
+| [2834-find-the-minimum-possible-sum-of-a-beautiful-array](https://github.com/JayantKumar12209/DSA-Solution/tree/master/2834-find-the-minimum-possible-sum-of-a-beautiful-array) |
+<!---LeetCode Topics End-->
