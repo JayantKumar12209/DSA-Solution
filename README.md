@@ -51,3 +51,18 @@
 *Last updated: 2026-12-30* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [4107-count-valid-suffix-sorts-i](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4107-count-valid-suffix-sorts-i) |
+## Hash Table
+|  |
+| ------- |
+| [4107-count-valid-suffix-sorts-i](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4107-count-valid-suffix-sorts-i) |
+## Counting
+|  |
+| ------- |
+| [4107-count-valid-suffix-sorts-i](https://github.com/JayantKumar12209/DSA-Solution/tree/master/4107-count-valid-suffix-sorts-i) |
+<!---LeetCode Topics End-->
